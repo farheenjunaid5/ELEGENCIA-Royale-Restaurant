@@ -265,3 +265,86 @@ margin-bottom: 50px;
         opacity: 1;
     }
 }
+/* ____________________________________________________________________________________signup work started */
+
+.signup{
+    width: 60%;
+    height: 60vh;
+    margin: 0 auto;
+    display: block;
+    color: white;
+    text-transform: capitalize;
+    margin-top: 10px;
+     font-family: "Josefin Sans", sans-serif;
+     
+       animation-name: slide ;
+    animation-duration: 3s;
+    animation-delay: 0.1s;
+}
+hr{
+     border: 1px solid #C5A46D;
+}
+.signup h1{
+    font-size: 4rem;
+   text-align: center;
+   color: #C5A46D;
+   padding-top: 30px;
+}
+.signup h3{
+    font-size: 2rem;
+   text-align: center;
+   color: #C5A46D;
+   text-transform: uppercase;
+   padding: 30px 0px;
+}
+.signup h4{
+    font-size: 1rem;
+   text-align: center;
+   color: white;
+   font-family: Arial, Helvetica, sans-serif;
+   line-height: 1.5;
+}
+input{
+    width: 60%;
+    height: 5vh;
+    text-align: left;
+    padding: 10px 20px;
+    margin-left: 20px;
+    font-size: 1rem;
+    text-transform: capitalize;
+    border:  4px solid #C5A46D;
+}
+.btn-form{
+    width: 40%;
+    height: 8vh;
+    background-color: #C5A46D;
+    color: black;
+    font-size: 1.5rem;
+    text-align: center;
+padding: 20px 0px;
+text-transform: uppercase;
+margin: 0 auto;
+font-weight: 600;
+margin: 30px 0px;
+border-radius: 10px;
+border: none;
+display: block;
+}
+.btn-form:hover{
+     background-color:black ;
+    color: #C5A46D;
+    border: none;
+}
+form{
+    background: #171717;
+}
+.ayy{
+    text-decoration: none;
+    color: #C5A46D;
+    font-size: 1.3rem;
+}
+form p{
+    color: white;
+    padding: 20px 0px;
+    font-size: 0.8rem;
+}
