@@ -13,11 +13,11 @@ body {
 
 nav {
     display: flex;
-    justify-content: center;
+    justify-content: space-between;
     align-items: center;
     width: 100%;
     height: 100px;
-    padding-top: 10px;
+    padding: 0 30px;
 }
 
 .left {
@@ -42,9 +42,9 @@ nav {
 .middle a {
     text-decoration: none;
     color: white;
-    margin-left: 35px;
-    font-size: 1.2rem;
-    font-weight: 600;
+    margin: 0 15px;
+    font-size: 1rem;
+    font-weight: 500;
 }
 
 .middle a:hover {
@@ -79,7 +79,7 @@ nav {
 }
 
 /* _____________________________________________________________________________________________nav done */
-#HERO{
+#HERO {
     display: flex;
     justify-content: center;
     align-items: center;
@@ -92,8 +92,8 @@ nav {
     text-align: left;
     padding: 20px;
     width: 45%;
-   
-    animation-name: slideup ;
+
+    animation-name: slideup;
     animation-duration: 3s;
     animation-delay: 0.1s;
 }
@@ -103,16 +103,17 @@ nav {
         transform: translateX(-200PX);
         opacity: 0;
     }
-    to{
-        transform: translateY(0PX); 
+
+    to {
+        transform: translateY(0PX);
         opacity: 1;
     }
 }
+
 .hero1 h1 {
     font-size: 5rem;
     color: #FFD28D;
     font-family: 'Times New Roman', Times, serif;
-    font-style: 700;
 }
 
 .hero1 h4 {
@@ -124,7 +125,7 @@ nav {
     width: 45%;
     text-align: right;
 
-     animation-name: slide ;
+    animation-name: slide;
     animation-duration: 3s;
     animation-delay: 0.1s;
 }
@@ -153,7 +154,8 @@ nav {
     color: #FFD28D;
     border: none;
 }
-marquee{
+
+marquee {
     color: #FFD28D;
     font-size: 4rem;
     font-weight: 600;
@@ -164,9 +166,10 @@ marquee{
     font-family: 'Times New Roman', Times, serif;
     margin-bottom: 30px;
 }
+
 /* _______________________________________________________________________________-about section */
 
-#ABOUT{
+#ABOUT {
     background-repeat: no-repeat;
     width: 98%;
     height: 500px;
@@ -175,12 +178,14 @@ marquee{
     background-size: cover;
     position: relative;
 }
-#ABOUT img{
+
+#ABOUT img {
     width: 100%;
     height: 100%;
     object-fit: cover;
 }
-#ABOUT h1{
+
+#ABOUT h1 {
     position: absolute;
     top: 50%;
     left: 40%;
@@ -191,25 +196,27 @@ marquee{
     letter-spacing: 4px;
 }
 
-#about-hero{
-display: flex;
-justify-content: center;
-align-items: center;
-width: 95%;
-margin: 0 auto;
-margin-top: 50px;
-margin-bottom: 50px;
+#about-hero {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 95%;
+    margin: 0 auto;
+    margin-top: 50px;
+    margin-bottom: 50px;
 }
-.about-text {
- animation-name: slideup ;
-    animation-duration: 3s;
-    animation-delay: 0.1s;
 
-     text-align: left;
+.about-text {
+    animation-name: slideup;
+    animation-duration: 3s;
+    animation-delay: 0.7s;
+
+    text-align: left;
     padding: 20px;
     width: 45%;
 
 }
+
 .about-text h1 {
     font-size: 4rem;
     color: #FFD28D;
@@ -220,8 +227,9 @@ margin-bottom: 50px;
     font-size: 1rem;
     color: white;
     font-family: Arial, Helvetica, sans-serif;
-      line-height: 1.9;
+    line-height: 1.9;
 }
+
 .about-text button {
     background-color: #FFD28D;
     color: black;
@@ -244,9 +252,9 @@ margin-bottom: 50px;
     width: 45%;
     text-align: right;
 
-    animation-name: slide ;
+    animation-name: slide;
     animation-duration: 3s;
-    animation-delay: 0.1s;
+    animation-delay: 0.7s;
 }
 
 .about-img img {
@@ -255,56 +263,65 @@ margin-bottom: 50px;
     object-fit: cover;
     border-radius: 20px;
 }
+
 @keyframes slide {
     from {
         transform: translateX(200PX);
         opacity: 0;
     }
-    to{
-        transform: translateY(0PX); 
+
+    to {
+        transform: translateY(0PX);
         opacity: 1;
     }
 }
+
 /* ____________________________________________________________________________________signup work started */
 
-.signup{
+.signup {
     width: 60%;
-    height: 60vh;
+    height: auto;
+    min-height: 50vh;
     margin: 0 auto;
     display: block;
     color: white;
     text-transform: capitalize;
     margin-top: 10px;
-     font-family: "Josefin Sans", sans-serif;
-     
-       animation-name: slide ;
+    font-family: "Josefin Sans", sans-serif;
+
+    animation-name: slide;
     animation-duration: 3s;
     animation-delay: 0.1s;
 }
-hr{
-     border: 1px solid #C5A46D;
+
+hr {
+    border: 1px solid #C5A46D;
 }
-.signup h1{
+
+.signup h1 {
     font-size: 4rem;
-   text-align: center;
-   color: #C5A46D;
-   padding-top: 30px;
+    text-align: center;
+    color: #C5A46D;
+    padding-top: 30px;
 }
-.signup h3{
+
+.signup h3 {
     font-size: 2rem;
-   text-align: center;
-   color: #C5A46D;
-   text-transform: uppercase;
-   padding: 30px 0px;
+    text-align: center;
+    color: #C5A46D;
+    text-transform: uppercase;
+    padding: 30px 0px;
 }
-.signup h4{
+
+.signup h4 {
     font-size: 1rem;
-   text-align: center;
-   color: white;
-   font-family: Arial, Helvetica, sans-serif;
-   line-height: 1.5;
+    text-align: center;
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.5;
 }
-input{
+
+input {
     width: 60%;
     height: 5vh;
     text-align: left;
@@ -312,39 +329,45 @@ input{
     margin-left: 20px;
     font-size: 1rem;
     text-transform: capitalize;
-    border:  4px solid #C5A46D;
+    border: 4px solid #C5A46D;
 }
-.btn-form{
+
+.btn-form {
     width: 40%;
     height: 8vh;
     background-color: #C5A46D;
     color: black;
     font-size: 1.5rem;
     text-align: center;
-padding: 20px 0px;
-text-transform: uppercase;
-margin: 0 auto;
-font-weight: 600;
-margin: 30px 0px;
-border-radius: 10px;
-border: none;
-display: block;
+    padding: 20px 0px;
+    text-transform: uppercase;
+    margin: 0 auto;
+    font-weight: 600;
+    margin: 30px 0px;
+    border-radius: 10px;
+    border: none;
+    display: block;
 }
-.btn-form:hover{
-     background-color:black ;
+
+.btn-form:hover {
+    background-color: black;
     color: #C5A46D;
     border: none;
 }
-form{
+
+form {
     background: #171717;
 }
-.ayy{
+
+.ayy {
     text-decoration: none;
     color: #C5A46D;
     font-size: 1.3rem;
 }
-form p{
+
+form p {
     color: white;
-    padding: 20px 0px;
+    padding: 20px 0px 60px 0px;
     font-size: 0.8rem;
+
 }
