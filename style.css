@@ -268,12 +268,12 @@ marquee {
 
 @keyframes slide {
     from {
-        transform: translateX(200PX);
+        transform: translateX(200px);
         opacity: 0;
     }
 
     to {
-        transform: translateY(0PX);
+        transform: translateX(0px);
         opacity: 1;
     }
 }
@@ -379,4 +379,67 @@ form p {
     padding: 20px 0px 30px;
     font-size: 0.8rem;
 
+}
+
+/* _________________________________________________________________________________-chef page  */
+
+.card-img-top{
+width: 500px;
+height: 500px;
+object-fit: contain;
+margin: 0 auto;
+}
+.card-title{
+    font-size: 2rem;
+    margin: 0 auto;
+    text-align: center;
+    font-weight: 800;
+    margin-top: 20px;
+
+     animation-name: slide ;
+     animation-delay: 0.8s;
+     animation-duration: 3s;
+}
+.card-text{
+     font-size: 1.3rem;
+    margin: 0 auto;
+    text-align: center;
+    font-weight: 600;
+
+     animation-name: slider;
+     animation-delay: 0.8s;
+     animation-duration: 3s;
+}
+.card{
+    background-color: black;
+    color: #C5A46D;
+    border: 1px solid #C5A46D;
+
+    
+    animation: fadeup 1.5s ease forwards;
+}
+.row{
+    width: 97%;
+    margin: 0 auto;
+    margin-top: 20px;
+}
+@keyframes fadeup{
+    from{
+        transform: translateY(200px);
+        opacity: 0;
+    }
+     to{
+        transform: translateY(0px);
+        opacity: 1;
+    }
+}
+@keyframes slider {
+    from{
+        transform: translateX(-200px);
+        opacity: 0;
+    }
+    to{
+        transform: translateX(0px);
+        opacity: 1;
+    }
 }
