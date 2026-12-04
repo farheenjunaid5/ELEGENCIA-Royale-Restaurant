@@ -68,12 +68,12 @@ nav {
     margin-top: 20px;
     cursor: pointer;
     font-size: 1rem;
-    border: 3px solid brown;
+    border: 3px solid #C5A46D;
     font-weight: 700;
 }
 
 .btn1:hover {
-    background-color: grey;
+    background-color: black;
     color: #FFD28D;
     border: none;
 }
@@ -148,11 +148,11 @@ nav {
     margin-top: 20px;
     cursor: pointer;
     font-size: 1.7rem;
-    border: 3px solid brown;
+    border: 3px solid #C5A46D;
 }
 
 .btn2:hover {
-    background-color: grey;
+    background-color: black;
     color: #FFD28D;
     border: none;
 }
@@ -245,7 +245,7 @@ marquee {
 }
 
 .about-text button:hover {
-    background-color: grey;
+    background-color: black;
     color: #FFD28D;
     border: none;
 }
@@ -443,3 +443,144 @@ margin: 0 auto;
         opacity: 1;
     }
 }
+/* ________________________________________________________________________________________menu page started  */
+
+#footer {
+    width: 100%;
+    height: 600px;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+    margin: 0 auto;
+    background-color: #1c1c1c;
+    border-bottom: 1px solid white;
+    margin-bottom: 10px;
+
+}
+
+.box-one,
+.box-two,
+.box-three,
+.box-four {
+    width: 90%;
+    height: auto;
+    margin: 30px;
+    padding: 30px;
+}
+
+.box-one img {
+    width: 10vw;
+    height: 8vh;
+    object-fit: contain;
+    margin: 0;
+    vertical-align: middle;
+}
+
+.box-one h1 {
+    color: grey;
+    font-size: 1.3rem;
+    font-weight: 200;
+    margin-top: 30px;
+    margin-bottom: 50px;
+
+}
+
+.subscribe {
+    display: flex;
+    align-items: center;
+}
+
+.subscribe button {
+    padding: 15px 20px;
+    font-size: 15px;
+    background-color: red;
+    color: white;
+
+}
+
+.subscribe input {
+    flex: 1;
+    padding: 15px;
+    font-size: 15px;
+
+}
+
+.subscribe button:hover {
+    background-color: white;
+    color: red;
+}
+
+
+.box-two h1 {
+    color: white;
+    font-size: 2rem;
+    font-weight: 500;
+    margin-bottom: 50px;
+}
+
+.box-two a {
+    text-decoration: none;
+    font-size: 1.5rem;
+    color: grey;
+}
+
+.box-three h1 {
+    color: white;
+    font-size: 2.2rem;
+    font-weight: 500;
+    margin-bottom: 50px;
+}
+
+.box-three a {
+    text-decoration: none;
+    font-size: 1.5rem;
+    color: grey;
+}
+
+.box-four h1 {
+    color: white;
+    font-size: 2rem;
+    font-weight: 500;
+    margin-bottom: 50px;
+}
+
+.box-four h3,
+.box-four h4 {
+    text-decoration: none;
+    font-size: 1.2rem;
+    font-weight: 400;
+    color: grey;
+}
+
+#last {
+    width: 90%;
+    margin: 0 auto;
+    height: 80px;
+    margin-top: 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.last-one {
+    font-size: 1.2rem;
+    color: white;
+    text-transform: capitalize;
+    font-weight: 500;
+
+}
+
+.last-two a {
+    font-size: 1rem;
+    color: white;
+    text-transform: capitalize;
+    font-weight: 400;
+    text-decoration: none;
+}
+
+.last-two {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+
